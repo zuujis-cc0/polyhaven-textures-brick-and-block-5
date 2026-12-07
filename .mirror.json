@@ -1,5 +1,7 @@
 {
- "assets": {},
+ "assets": {
+  "red_brick_floor": "fef2703259218231ce387ec8bf941fd20df787f5"
+ },
  "license": "https://polyhaven.com/license",
  "site": "https://polyhaven.com",
  "source": "polyhaven",
